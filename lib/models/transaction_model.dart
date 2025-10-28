@@ -1,8 +1,6 @@
-// lib/models/transaction_model.dart
-
 class TransactionModel {
   final String description;
-  final double amount; // Kita anggap semua dalam IDR (selalu positif)
+  final double amount; 
   final String category;
   final DateTime date;
   final String type; // 'income' atau 'expense'
@@ -12,6 +10,6 @@ class TransactionModel {
     required this.amount,
     required this.category,
     required this.date,
-    required this.type, // <-- TAMBAHAN
+    required this.type,
   });
 }
