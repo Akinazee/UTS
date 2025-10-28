@@ -1,12 +1,6 @@
-// lib/services/currency_service.dart
-
-// 1. Nanti kamu perlu impor ini saat pakai API asli
-// import 'package:http/http.dart' as http;
-// import 'dart:convert';
-
 class CurrencyService {
 
-  // Ini adalah data dummy (palsu) untuk kurs mata uang
+  // Ini adalah data dummy
   final Map<String, double> _dummyRates = {
     'USD': 0.000061, // 1 IDR = 0.000061 USD (atau 1 USD = ~16,300 IDR)
     'EUR': 0.000057, // 1 IDR = 0.000057 EUR (atau 1 EUR = ~17,500 IDR)
@@ -17,12 +11,12 @@ class CurrencyService {
   /// [amountInIdr] adalah jumlah dalam Rupiah
   /// [toCurrency] adalah mata uang tujuan (misal: "USD")
   Future<double> convert(double amountInIdr, String toCurrency) async {
-    // ---- SIMULASI DELAY JARINGAN/API ----
+    //SIMULASI DELAY JARINGAN/API
     await Future.delayed(const Duration(milliseconds: 700));
 
-    // ==============================================================
-    // ==== ⬇️ IMPLEMENTASI API FRANKFURTER.APP DIMULAI DI SINI ⬇️ ====
-    // ==============================================================
+
+    //IMPLEMENTASI API FRANKFURTER.APP
+
 
     /*
     try {
@@ -41,12 +35,12 @@ class CurrencyService {
     }
     */
 
-    // ==============================================================
-    // ==== ⬆️ IMPLEMENTASI API FRANKFURTER.APP BERAKHIR DI SINI ⬆️ ====
-    // ==============================================================
+
+    // IMPLEMENTASI API FRANKFURTER.APP BERAKHIR
 
 
-    // ---- LOGIKA DUMMY (HAPUS INI JIKA SUDAH PAKAI API) ----
+
+    //LOGIKA DUMMY 
     if (_dummyRates.containsKey(toCurrency)) {
       double rate = _dummyRates[toCurrency]!;
       return amountInIdr * rate;
